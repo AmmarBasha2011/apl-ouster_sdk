@@ -1,0 +1,20 @@
+{
+  "name": "ouster_sdk",
+  "package": "ouster_sdk",
+  "version": "1.0.0",
+  "title": "مكتبة ouster_sdk للغة APL",
+  "description": "مكتبة ouster للغة APL. كلمات عربية للغة APL تلف حزمة ouster.",
+  "entry": "ouster_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ouster_sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ouster_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ouster_sdk"
+}
